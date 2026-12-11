@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "수분 미스트",
+    "brand": "세타필",
+    "category": "미스트",
+    "description": "건조한 피부를 위한 수분을 채워주는 미스트. 언제나 촉촉함을 유지해 줍니다.",
+    "imageUrl": "https://raw.githubusercontent.com/Sso1002/skincare-data/main/cleanser.jpg"
+  },
+  {
+    "id": 2,
+    "name": "독도 토너",
+    "brand": "라운드랩",
+    "category": "토너",
+    "description": "울릉도 해양심층수의 미네랄 성분이 각질을 부드럽게 정돈하고 수분을 채워주는 데일리 토너.",
+    "imageUrl": "https://raw.githubusercontent.com/Sso1002/skincare-data/main/toner.jpg"
+  },
+  {
+    "id": 3,
+    "name": "나이아신아마이드 10% + 징크 1%",
+    "brand": "디오디너리",
+    "category": "세럼",
+    "description": "피지 분비를 조절하고 모공과 피부 결을 매끄럽게 정돈해 주는 고농축 세럼.",
+    "imageUrl": "https://raw.githubusercontent.com/Sso1002/skincare-data/main/serum.jpg"
+  },
+  {
+    "id": 4,
+    "name": "세라마이드 아토 집중 크림",
+    "brand": "일리윤",
+    "category": "크림",
+    "description": "피부 장벽을 탄탄하게 보호해 주는 고보습 저자극 크림. 건조한 계절에 특히 좋습니다.",
+    "imageUrl": "https://raw.githubusercontent.com/Sso1002/skincare-data/main/cream.jpg"
+  },
+  {
+    "id": 5,
+    "name": "마데카소사이드 흔적 앰플",
+    "brand": "백당고",
+    "category": "앰플",
+    "description": "자극받은 피부를 빠르게 진정시키고 칙칙한 잡티 흔적을 케어해 주는 진정 앰플.",
+    "imageUrl": "https://raw.githubusercontent.com/Sso1002/skincare-data/main/ampoule.jpg"
+  }
+]
